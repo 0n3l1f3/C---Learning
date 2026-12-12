@@ -2,6 +2,7 @@
 #include <math.h>
 
 int main(){
+    
     double principal = 0.0;
     double rate = 0.0; 
     int years = 0;
@@ -25,7 +26,7 @@ int main(){
 
     total = principal * pow(1 + rate/timesCompounded, timesCompounded*years);
 
-    printf("After %d years, teh total will be $%.2lf", years, total);
+    printf("After %d years, the total will be $%.2lf", years, total);
 
     return 0;
 }
